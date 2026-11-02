@@ -14,3 +14,4 @@ Ja de har et - man kan via CDN eller lokalt.
 Man kan indlæse filer og koble animationer op til eventlisteners.
 
 # hvilke hosting muligheder er der i forbindelse med systemet
+CDN/lokalt (?)
