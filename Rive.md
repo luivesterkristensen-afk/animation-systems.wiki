@@ -5,7 +5,7 @@ SVG-baseret. (Vector)
 
 # hvordan implementeres det i DOMén
 
-I et canvas element, og et script.
+I et canvas element, og et script. Du skal linke et script med en rive instance.
 
 # er der et API eller Library der kan hjælpe impementation
 
